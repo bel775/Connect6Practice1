@@ -1,0 +1,308 @@
+[Sun Nov 16 11:45:28 202] - depth 4
+[Sun Nov 16 11:45:32 202] - new black
+[Sun Nov 16 11:45:42 202] - print
+[Sun Nov 16 11:46:13 202] - white IJHJ
+[Sun Nov 16 11:46:16 202] - print
+[Sun Nov 16 11:46:36 202] - black JLKJ
+[Sun Nov 16 11:46:39 202] - print
+[Sun Nov 16 11:47:01 202] - white GJFJ
+[Sun Nov 16 11:47:03 202] - print
+[Sun Nov 16 11:47:33 202] - black KKJI
+[Sun Nov 16 11:47:35 202] - print
+[Sun Nov 16 11:47:43 202] - next
+[Sun Nov 16 11:49:31 202] - print
+[Sun Nov 16 11:50:27 202] - exit
+[Sun Nov 16 11:50:31 202] - new black
+[Sun Nov 16 11:50:34 202] - print
+[Sun Nov 16 11:52:01 202] - exit
+[Sun Nov 16 11:52:06 202] - new black
+[Sun Nov 16 11:52:09 202] - print
+[Sun Nov 16 11:52:25 202] - white IIIJ
+[Sun Nov 16 11:52:36 202] - black JKJL
+[Sun Nov 16 11:52:39 202] - print
+[Sun Nov 16 11:52:55 202] - white IKIL
+[Sun Nov 16 11:52:57 202] - print
+[Sun Nov 16 11:53:07 202] - black JMJN
+[Sun Nov 16 11:53:09 202] - print
+[Sun Nov 16 11:53:24 202] - white IMIN
+[Sun Nov 16 11:53:27 202] - print
+[Sun Nov 16 12:00:32 202] - exit
+[Sun Nov 16 12:00:41 202] - new black
+[Sun Nov 16 12:00:43 202] - print
+[Sun Nov 16 12:00:48 202] - exit
+[Sun Nov 16 12:00:52 202] - new black
+[Sun Nov 16 12:00:55 202] - print
+[Sun Nov 16 12:01:44 202] - white IJIK
+[Sun Nov 16 12:01:58 202] - black KJKK
+[Sun Nov 16 12:02:00 202] - print
+[Sun Nov 16 12:02:21 202] - white ILIM
+[Sun Nov 16 12:02:55 202] - black KIJI
+[Sun Nov 16 12:02:56 202] - print
+[Sun Nov 16 12:03:06 202] - next
+[Sun Nov 16 12:15:45 202] - depth 4
+[Sun Nov 16 12:15:49 202] - new black
+[Sun Nov 16 12:15:51 202] - print
+[Sun Nov 16 12:16:09 202] - white IIIJ
+[Sun Nov 16 12:16:18 202] - black KJKK
+[Sun Nov 16 12:16:28 202] - white IKIL
+[Sun Nov 16 12:16:42 202] - black LJKI
+[Sun Nov 16 12:16:44 202] - print
+[Sun Nov 16 12:16:52 202] - next
+[Sun Nov 16 12:18:13 202] - print
+[Sun Nov 16 12:18:57 202] - black IHHJ
+[Sun Nov 16 12:18:59 202] - print
+[Sun Nov 16 12:19:04 202] - next
+[Sun Nov 16 12:20:13 202] - print
+[Sun Nov 16 12:20:50 202] - black JKJN
+[Sun Nov 16 12:20:52 202] - print
+[Sun Nov 16 12:21:00 202] - next
+[Sun Nov 16 12:22:17 202] - print
+[Sun Nov 16 12:22:42 202] - white INIO
+[Sun Nov 16 12:22:44 202] - print
+[Sun Nov 16 12:23:02 202] - exit
+[Sun Nov 16 12:24:03 202] - depth 4
+[Sun Nov 16 12:24:11 202] - next
+[Sun Nov 16 12:25:45 202] - depth 4
+[Sun Nov 16 12:25:51 202] - new black
+[Sun Nov 16 12:25:58 202] - print
+[Sun Nov 16 12:26:14 202] - move IIIJ
+[Sun Nov 16 12:27:11 202] - print
+[Sun Nov 16 12:27:30 202] - move IKIL
+[Sun Nov 16 12:28:50 202] - print
+[Sun Nov 16 12:29:54 202] - exit
+[Sun Nov 16 12:30:01 202] - depth 4
+[Sun Nov 16 12:30:04 202] - new black
+[Sun Nov 16 12:30:07 202] - print
+[Sun Nov 16 12:30:38 202] - move JIII
+[Sun Nov 16 12:31:58 202] - print
+[Sun Nov 16 12:32:28 202] - move HIGI
+[Sun Nov 16 12:34:00 202] - print
+[Sun Nov 16 12:34:58 202] - exit
+[Sun Nov 16 12:35:03 202] - depth 4
+[Sun Nov 16 12:35:06 202] - new black
+[Sun Nov 16 12:35:09 202] - print
+[Sun Nov 16 12:35:28 202] - move JIIJ
+[Sun Nov 16 12:39:02 202] - print
+[Sun Nov 16 12:39:27 202] - move KHHK
+[Sun Nov 16 12:40:29 202] - print
+[Sun Nov 16 12:40:51 202] - exit
+[Sun Nov 16 12:40:56 202] - drpth 4
+[Sun Nov 16 12:40:59 202] - new black
+[Sun Nov 16 12:41:02 202] - print
+[Sun Nov 16 12:41:41 202] - move IKHL
+[Sun Nov 16 12:47:38 202] - depth 4
+[Sun Nov 16 12:47:43 202] - new black
+[Sun Nov 16 12:47:45 202] - print
+[Sun Nov 16 12:48:07 202] - move IJHK
+[Sun Nov 16 12:48:59 202] - print
+[Sun Nov 16 12:49:34 202] - move GLFM
+[Sun Nov 16 12:50:31 202] - print
+[Sun Nov 16 12:50:48 202] - exit
+[Sun Nov 16 12:50:53 202] - depth 4
+[Sun Nov 16 12:50:57 202] - new black
+[Sun Nov 16 12:51:01 202] - print
+[Sun Nov 16 12:51:19 202] - move JKIL
+[Sun Nov 16 12:53:17 202] - print
+[Sun Nov 16 12:54:14 202] - move IJHI
+[Sun Nov 16 12:58:04 202] - print
+[Sun Nov 16 12:58:40 202] - move KLGH
+[Sun Nov 16 13:01:50 202] - print
+[Sun Nov 16 13:02:18 202] - exit
+[Sun Nov 16 13:02:26 202] - depth 4
+[Sun Nov 16 13:02:29 202] - new black
+[Sun Nov 16 13:02:32 202] - print
+[Sun Nov 16 13:03:03 202] - move JIJH
+[Sun Nov 16 13:04:15 202] - print
+[Sun Nov 16 13:04:57 202] - move JGJF
+[Sun Nov 16 13:05:51 202] - print
+[Sun Nov 16 13:06:03 202] - next
+[Sun Nov 16 13:07:06 202] - print
+[Sun Nov 16 13:07:15 202] - next
+[Sun Nov 16 13:10:30 202] - print
+[Sun Nov 16 13:10:39 202] - exit
+[Sun Nov 16 13:10:42 202] - depth 4
+[Sun Nov 16 13:10:45 202] - new black
+[Sun Nov 16 13:10:49 202] - print
+[Sun Nov 16 13:11:16 202] - white IJGJ
+[Sun Nov 16 13:11:29 202] - move JIJK
+[Sun Nov 16 13:12:18 202] - print
+[Sun Nov 16 13:13:46 202] - black JHJL
+[Sun Nov 16 13:14:19 202] - move IHIK
+[Sun Nov 16 13:15:10 202] - print
+[Sun Nov 16 13:17:06 202] - exit
+[Sun Nov 16 13:17:14 202] - depth 4
+[Sun Nov 16 13:17:17 202] - new black
+[Sun Nov 16 13:17:25 202] - print
+[Sun Nov 16 13:18:01 202] - white IJHJ
+[Sun Nov 16 13:18:03 202] - print
+[Sun Nov 16 13:18:26 202] - black JIJH
+[Sun Nov 16 13:18:28 202] - print
+[Sun Nov 16 13:19:06 202] - white JKKI
+[Sun Nov 16 13:19:08 202] - print
+[Sun Nov 16 13:19:21 202] - black JGJF
+[Sun Nov 16 13:19:23 202] - print
+[Sun Nov 16 13:19:44 202] - move IIKH
+[Sun Nov 16 13:20:20 202] - print
+[Sun Nov 16 13:20:53 202] - move LGHH
+[Sun Nov 16 13:21:47 202] - print
+[Sun Nov 16 13:21:51 202] - exit
+[Sun Nov 16 13:21:58 202] - depth 4
+[Sun Nov 16 13:22:03 202] - new black
+[Sun Nov 16 13:22:06 202] - print
+[Sun Nov 16 13:22:25 202] - white JIJH
+[Sun Nov 16 13:22:36 202] - black KJIJ
+[Sun Nov 16 13:22:44 202] - print
+[Sun Nov 16 13:23:11 202] - white KKLL
+[Sun Nov 16 13:23:26 202] - black LJHJ
+[Sun Nov 16 13:23:28 202] - print
+[Sun Nov 16 13:23:53 202] - move JKMJ
+[Sun Nov 16 13:24:15 202] - print
+[Sun Nov 16 13:24:31 202] - exit
+[Sun Nov 16 13:24:39 202] - depth 4
+[Sun Nov 16 13:24:42 202] - new black
+[Sun Nov 16 13:24:43 202] - print
+[Sun Nov 16 13:24:59 202] - move JAJB
+[Sun Nov 16 13:25:29 202] - print
+[Sun Nov 16 13:25:45 202] - move JSJR
+[Sun Nov 16 13:27:13 202] - print
+[Sun Nov 16 13:27:32 202] - move ARAS
+[Sun Nov 16 13:28:27 202] - print
+[Sun Nov 16 13:48:22 202] - exit
+[Sun Nov 16 13:48:31 202] - depth 6
+[Sun Nov 16 13:48:34 202] - new black
+[Sun Nov 16 13:48:42 202] - print
+[Sun Nov 16 13:49:05 202] - white JIJH
+[Sun Nov 16 13:49:13 202] - black KJIJ
+[Sun Nov 16 13:49:17 202] - print
+[Sun Nov 16 13:49:36 202] - white KIII
+[Sun Nov 16 13:49:43 202] - black LJHJ
+[Sun Nov 16 13:49:45 202] - print
+[Sun Nov 16 13:50:19 202] - move IHMJ
+[Sun Nov 16 13:51:44 202] - depth 4
+[Sun Nov 16 13:51:48 202] - new black
+[Sun Nov 16 13:51:52 202] - print
+[Sun Nov 16 13:52:04 202] - print JIJH
+[Sun Nov 16 13:52:10 202] - print
+[Sun Nov 16 13:52:18 202] - white JIJH
+[Sun Nov 16 13:52:29 202] - black KJIJ
+[Sun Nov 16 13:52:31 202] - print
+[Sun Nov 16 13:52:49 202] - white IHKI
+[Sun Nov 16 13:52:57 202] - black LJHJ
+[Sun Nov 16 13:53:00 202] - print
+[Sun Nov 16 13:53:14 202] - move MJJK
+[Sun Nov 16 13:54:12 202] - print
+[Sun Nov 16 13:54:39 202] - move LILK
+[Sun Nov 16 13:55:28 202] - print
+[Sun Nov 16 14:08:07 202] - depth 6
+[Sun Nov 16 14:08:10 202] - depth 4
+[Sun Nov 16 14:08:13 202] - new black
+[Sun Nov 16 14:08:21 202] - print
+[Sun Nov 16 14:08:30 202] - white JIJH
+[Sun Nov 16 14:08:38 202] - black KJIJ
+[Sun Nov 16 14:08:39 202] - print
+[Sun Nov 16 14:09:00 202] - white IIIH
+[Sun Nov 16 14:09:08 202] - black LJHJ
+[Sun Nov 16 14:09:10 202] - print
+[Sun Nov 16 14:09:27 202] - move MJKK
+[Sun Nov 16 14:10:18 202] - print
+[Sun Nov 16 14:10:41 202] - exit
+[Sun Nov 16 14:10:45 202] - depth 6
+[Sun Nov 16 14:10:48 202] - depth 4
+[Sun Nov 16 14:10:52 202] - new black
+[Sun Nov 16 14:11:01 202] - print
+[Sun Nov 16 14:11:12 202] - white IIIJ
+[Sun Nov 16 14:11:21 202] - black JIJK
+[Sun Nov 16 14:11:32 202] - white LJLK
+[Sun Nov 16 14:11:47 202] - black JHJL
+[Sun Nov 16 14:11:49 202] - print
+[Sun Nov 16 14:12:09 202] - move KJKI
+[Sun Nov 16 14:12:24 202] - print
+[Sun Nov 16 14:14:02 202] - depth 4
+[Sun Nov 16 14:14:09 202] - new black
+[Sun Nov 16 14:14:12 202] - print
+[Sun Nov 16 14:14:23 202] - white KJKK
+[Sun Nov 16 14:14:31 202] - black JKJL
+[Sun Nov 16 14:14:36 202] - white IIIJ
+[Sun Nov 16 14:14:46 202] - black JMJN
+[Sun Nov 16 14:14:47 202] - print
+[Sun Nov 16 14:15:06 202] - move LLHI
+[Sun Nov 16 14:15:35 202] - print
+[Sun Nov 16 14:24:19 202] - depth 4
+[Sun Nov 16 14:24:35 202] - new black
+[Sun Nov 16 14:24:38 202] - print
+[Sun Nov 16 14:24:55 202] - white IJII
+[Sun Nov 16 14:25:02 202] - black JKJL
+[Sun Nov 16 14:25:14 202] - white KIKJ
+[Sun Nov 16 14:25:23 202] - black JMJN
+[Sun Nov 16 14:25:25 202] - print
+[Sun Nov 16 14:25:51 202] - move LKJI
+[Sun Nov 16 14:26:01 202] - print
+[Sun Nov 16 14:26:54 202] - exit
+[Sun Nov 16 14:26:59 202] - depth 4
+[Sun Nov 16 14:27:22 202] - new black
+[Sun Nov 16 14:27:24 202] - print
+[Sun Nov 16 14:27:39 202] - white JIII
+[Sun Nov 16 14:27:47 202] - black KJLJ
+[Sun Nov 16 14:28:01 202] - white LMKK
+[Sun Nov 16 14:28:08 202] - black IJHJ
+[Sun Nov 16 14:28:09 202] - print
+[Sun Nov 16 14:28:29 202] - move LKMJ
+[Sun Nov 16 14:28:32 202] - print
+[Sun Nov 16 14:29:04 202] - exit
+[Sun Nov 16 14:29:09 202] - depth 4
+[Sun Nov 16 14:29:21 202] - new black
+[Sun Nov 16 14:29:24 202] - print
+[Sun Nov 16 14:29:57 202] - white JIIJ
+[Sun Nov 16 14:30:04 202] - black JKJL
+[Sun Nov 16 14:30:07 202] - print
+[Sun Nov 16 14:30:25 202] - white KHHK
+[Sun Nov 16 14:30:38 202] - black KJII
+[Sun Nov 16 14:30:40 202] - print
+[Sun Nov 16 14:30:52 202] - next
+[Sun Nov 16 14:30:57 202] - print
+[Sun Nov 16 14:31:06 202] - next
+[Sun Nov 16 14:31:18 202] - print
+[Sun Nov 16 14:32:03 202] - depth 4
+[Sun Nov 16 14:32:13 202] - new black
+[Sun Nov 16 14:32:17 202] - print
+[Sun Nov 16 14:32:35 202] - white JIJH
+[Sun Nov 16 14:32:45 202] - black KIIK
+[Sun Nov 16 14:32:47 202] - print
+[Sun Nov 16 14:33:05 202] - white KJIH
+[Sun Nov 16 14:33:18 202] - black LHHL
+[Sun Nov 16 14:33:20 202] - print
+[Sun Nov 16 14:33:35 202] - move JKMG
+[Sun Nov 16 14:33:38 202] - print
+[Sun Nov 16 14:35:32 202] - depth 4
+[Sun Nov 16 14:35:38 202] - new black
+[Sun Nov 16 14:35:40 202] - print
+[Sun Nov 16 14:35:51 202] - white JIJH
+[Sun Nov 16 14:36:00 202] - black IIKK
+[Sun Nov 16 14:36:10 202] - white KJLJ
+[Sun Nov 16 14:36:11 202] - print
+[Sun Nov 16 14:36:26 202] - black HHLL
+[Sun Nov 16 14:36:28 202] - print
+[Sun Nov 16 14:36:51 202] - white JKJL
+[Sun Nov 16 14:36:52 202] - print
+[Sun Nov 16 14:36:55 202] - next
+[Sun Nov 16 14:36:58 202] - print
+[Sun Nov 16 14:37:34 202] - depth 4
+[Sun Nov 16 14:37:39 202] - new black
+[Sun Nov 16 14:38:16 202] - print
+[Sun Nov 16 14:38:29 202] - white JIIJ
+[Sun Nov 16 14:38:35 202] - black JKJL
+[Sun Nov 16 14:38:42 202] - print
+[Sun Nov 16 14:38:52 202] - white KHHK
+[Sun Nov 16 14:39:04 202] - black KIKJ
+[Sun Nov 16 14:39:06 202] - print
+[Sun Nov 16 14:39:11 202] - next
+[Sun Nov 16 14:40:14 202] - print
+[Sun Nov 16 14:41:01 202] - depth 4
+[Sun Nov 16 14:41:08 202] - new black
+[Sun Nov 16 14:41:12 202] - print
+[Sun Nov 16 14:41:23 202] - white JIIJ
+[Sun Nov 16 14:41:28 202] - black JKJL
+[Sun Nov 16 14:41:40 202] - white KHHK
+[Sun Nov 16 14:41:42 202] - print
+[Sun Nov 16 14:41:57 202] - move KIKJ
+[Sun Nov 16 14:44:10 202] - print
